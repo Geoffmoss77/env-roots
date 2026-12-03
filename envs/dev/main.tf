@@ -8,7 +8,7 @@
 # }
 
 module "network" {
-  source               = "git::https://github.com/Geoffmoss77/terraform-aws-module-network.git?ref=v1.0.0"
+  source               = "git::https://github.com/Geoffmoss77/terraform-aws-module-network.git?ref=v1.0.2"
   prefix               = local.prefix
   base_tags            = local.base_tags
   region               = var.region
