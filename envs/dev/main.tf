@@ -7,6 +7,9 @@
 #  source = "../../artifacts/local-modules/compute"
 # }
 
+# PR planning validation test
+
+
 module "network" {
   source               = "git::https://github.com/Geoffmoss77/terraform-aws-module-network.git?ref=v1.0.2"
   prefix               = local.prefix
