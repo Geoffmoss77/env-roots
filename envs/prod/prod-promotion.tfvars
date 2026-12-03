@@ -4,7 +4,9 @@ promotion_approved_by = "Change Advisory Board"
 promotion_reason      = "No-Op"
 
 # --- Executable intent (machine-enforced) ---
+promotion_reason = "Compute update"
+
 approved_refs = {
   network = "v1.0.2"
-  compute = "v1.0.0"
+  compute = "v1.0.1"
 }
