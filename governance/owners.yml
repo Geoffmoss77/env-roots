@@ -11,3 +11,5 @@ environments:
   prod:
     owners:
       - prod-owner
+      - geoffmoss77
+      
