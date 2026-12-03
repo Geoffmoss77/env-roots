@@ -8,6 +8,7 @@ environments:
   test:
     owners:
       - test-owner
+      - geoffmoss77
   prod:
     owners:
       - prod-owner
